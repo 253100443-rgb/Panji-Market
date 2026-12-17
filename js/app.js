@@ -96,7 +96,10 @@
   }
   function cover(account, cls, rankOverride) {
     var meta = gameMeta(account.game);
-    return '<div class="cover ' + (cls || "") + '" style="background:' + meta.cover + '" aria-hidden="true">' +
+    var bg = meta.image
+      ? "background-image:linear-gradient(180deg,rgba(10,6,32,.04) 42%,rgba(10,6,32,.78) 100%),url('" + esc(meta.image) + "')"
+      : "background:" + meta.cover;
+    return '<div class="cover ' + (cls || "") + (meta.image ? " has-image" : "") + '" style="' + bg + '" aria-hidden="true">' +
       '<span class="spark">✦</span><span class="game-name">' + esc(account.game.toUpperCase()) + "</span>" +
       '<span class="rank">' + esc(rankOverride || account.rank) + "</span></div>";
   }
@@ -211,7 +214,7 @@
   function viewBeranda() {
     var cats = window.PM_DATA.games.map(function (g) {
       return '<button class="category-card" data-action="go-category" data-game="' + esc(g.name) + '">' +
-        '<span class="category-icon" aria-hidden="true">' + esc(g.short) + "</span>" +
+        '<span class="category-icon" aria-hidden="true" style="background-image:linear-gradient(180deg,rgba(10,6,32,.05),rgba(10,6,32,.55)),url(\'' + esc(g.image) + '\')">' + esc(g.short) + "</span>" +
         "<span><h3>" + esc(g.name) + '</h3><span>Lihat akun →</span></span></button>';
     }).join("");
     var cards = state.accounts.slice(0, 4).map(accountCard).join("");
