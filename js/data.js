@@ -2,10 +2,10 @@
    Front-end saja: data ini hanya contoh tampilan, bukan data sungguhan. */
 window.PM_DATA = {
   games: [
-    { name: "Mobile Legends", short: "ML", cover: "#eae2fc", image: "assets/game-mobile-legends.svg" },
-    { name: "Valorant", short: "VAL", cover: "#f9ebe9", image: "assets/game-valorant.svg" },
-    { name: "Genshin Impact", short: "GI", cover: "#e8f2f0", image: "assets/game-genshin-impact.svg" },
-    { name: "PUBG Mobile", short: "PUBG", cover: "#f3efdf", image: "assets/game-pubg-mobile.svg" }
+    { name: "Mobile Legends", short: "ML", cover: "#2a1a5e", image: "assets/game-mobile-legends.svg" },
+    { name: "Valorant", short: "VAL", cover: "#3a1626", image: "assets/game-valorant.svg" },
+    { name: "Genshin Impact", short: "GI", cover: "#123332", image: "assets/game-genshin-impact.svg" },
+    { name: "PUBG Mobile", short: "PUBG", cover: "#33270f", image: "assets/game-pubg-mobile.svg" }
   ],
 
   accounts: [
